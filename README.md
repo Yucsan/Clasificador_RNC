@@ -118,7 +118,7 @@ Curvas de *loss* y *accuracy* para detectar overfitting, y matriz de confusión 
 
 ![Curvas de entrenamiento](images/curvas_entrenamiento.png)
 
-El modelo converge en muy pocas épocas: la `val_accuracy` llega al **100 %** desde la época 2-3 y la `val_loss` se mantiene baja y estable. No se observa overfitting: la pérdida de validación no sube mientras la de entrenamiento baja.
+El modelo converge en muy pocas épocas: la `val_accuracy` llega al **100 %** en la época 2 y después se mantiene entre el 97.5 % y el 100 %, con la `val_loss` baja. La cifra final es la de la última época: 97.5 %. No se observa overfitting: la pérdida de validación no sube mientras la de entrenamiento baja.
 
 ### Matriz de confusión (validación)
 
@@ -177,7 +177,7 @@ pip install tensorflow matplotlib numpy scikit-learn jupyter
 #    └── Playa/
 
 # 4. Abrir el notebook
-jupyter notebook agenciaviajes.ipynb
+jupyter notebook chang_cam_fernandoyucsan_agenciaviajes.ipynb
 ```
 
 ---
@@ -196,4 +196,4 @@ jupyter notebook agenciaviajes.ipynb
 
 **Fernando Yucsan Chang Cam**
 
-[![GitHub](https://img.shields.io/badge/GitHub-<tu--usuario>-181717?logo=github)](https://github.com/<tu-usuario>)
+[![GitHub](https://img.shields.io/badge/GitHub-Yucsan-181717?logo=github)](https://github.com/Yucsan)
