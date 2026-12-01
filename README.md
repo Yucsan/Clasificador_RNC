@@ -1,5 +1,7 @@
 # 🏖️⛰️ Clasificador de fotos «Playa y Montaña» con Transfer Learning
 
+[English version](README.en.md)
+
 Clasificación binaria de imágenes (**Montaña** vs **Playa**) con una red neuronal convolucional basada en **Transfer Learning con MobileNetV2**, entrenada sobre un dataset muy pequeño (200 imágenes).
 
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
